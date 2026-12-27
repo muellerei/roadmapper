@@ -200,7 +200,7 @@ test('include_closed never touches the derivation, only the rows', () => {
 })
 
 test('a row carries its number for display, never parsed back out of the key', () => {
-  // Identity is the key's job, display is the number's (CONTEXT.md). Reading
+  // Identity is the key's job, display is the number's (GLOSSARY.md). Reading
   // it back out of the key inverts that — and under keyIs = "url" there is
   // no number in the key to read.
   const byUrl: CoreConfig = { ...cfg, keyIs: 'url' }

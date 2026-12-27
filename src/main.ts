@@ -160,7 +160,7 @@ function report(outcome: Outcome, out: (text: string) => void, err: (text: strin
 
 /**
  * One source per bundle kind, chosen by configuration and never by code
- * guessing (CONTEXT.md).
+ * guessing (GLOSSARY.md).
  *
  * Building and reading sit together because the two sources ask for
  * different things — epics for a group and the subgroups switch, milestones

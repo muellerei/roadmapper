@@ -38,7 +38,7 @@ is almost never to add a name to the list.
     src/core/            counts and groups; no network, no vendor terms
     src/output/notion/   maps to columns and writes
     docs/adr/            the decisions, and why
-    CONTEXT.md           the vocabulary
+    GLOSSARY.md          the vocabulary
 
 A change that crosses a stage boundary is usually a change that belongs
 in a different stage.

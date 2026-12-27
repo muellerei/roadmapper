@@ -6,7 +6,7 @@ import type { Client } from '@notionhq/client'
  *
  * That restraint is the point: the target is usually somebody else's table,
  * and a tool that silently retypes a column people work in would be the
- * opposite of safe to run repeatedly (CONTEXT.md, owned column).
+ * opposite of safe to run repeatedly (GLOSSARY.md, owned column).
  */
 const SHAPES: Readonly<Record<string, Record<string, unknown>>> = {
   key: { rich_text: {} },
