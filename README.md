@@ -414,6 +414,9 @@ database — every run asks GitLab again. The single file it ever writes is
 the configuration `roadmapper init` copies from the example, and that one
 holds no credentials by design.
 
+If you find something that contradicts this section,
+[SECURITY.md](SECURITY.md) says how to report it privately.
+
 ### What it is allowed to do
 
 Each side gets the narrowest thing that works, and the asymmetry is the
