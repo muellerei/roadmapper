@@ -35,7 +35,7 @@
   ],
   "dependencies": {
     "@notionhq/client": "^5.26.0",
-    "smol-toml": "^1.8.0"
+    "smol-toml": "^1.9.0"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
