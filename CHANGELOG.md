@@ -174,10 +174,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.0] - 2026-08-28
 
-The state the repository was published in. Never tagged and never
-released as a package — `package.json` carried this number, and the two
-commits below are what it stands for. Not verified against a live Notion
-workspace; see *Not yet verified* in the README for what that leaves open.
+The state the repository was published in: two commits, tagged as
+`v0.1.0` and available as a pre-release on GitHub since 2026-10-11. Not
+published on npm. Not verified against a live Notion workspace; see
+*Not yet verified* in the README for what that leaves open.
 
 ### Added
 
@@ -199,7 +199,7 @@ workspace; see *Not yet verified* in the README for what that leaves open.
   in the report rather than failing the run halfway through (ADR-0021).
 - Self-throttling at ~3 requests/second with `Retry-After` and jittered
   backoff, never configurable (ADR-0005).
-- 24 architecture decision records, `docs/architecture.md` for the stage
+- 23 architecture decision records, `docs/architecture.md` for the stage
   boundaries, and `GLOSSARY.md` for the vocabulary.
 - `scripts/check-boundaries.sh`, which makes the stage boundary of
   ADR-0003 and ADR-0008 runnable rather than merely written down.
