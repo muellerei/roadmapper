@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+    <img src="docs/images/banner-light.svg" width="900" alt="roadmapper: derive a Notion roadmap from GitLab epics and milestones, one way">
+  </picture>
+</p>
+
 # roadmapper
 
 [![checks](https://github.com/muellerei/roadmapper/actions/workflows/checks.yml/badge.svg)](https://github.com/muellerei/roadmapper/actions/workflows/checks.yml)
