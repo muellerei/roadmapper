@@ -154,6 +154,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   exercised above its lower bound, and the boundary script hung in no
   hook, so nothing ran it.
 
+- `SECURITY.md` says how to report a vulnerability privately, what the
+  tool can reach on each side, and what counts as a security problem
+  rather than a wrong value on the board.
+
 ### Security
 
 - `smol-toml` is at 1.9.1. Versions up to 1.8.0 parse a document in

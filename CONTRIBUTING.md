@@ -81,6 +81,9 @@ already explain.
 
 ## Reporting something
 
+If it could be used to attack the tool or the accounts it runs with,
+please report it privately: [SECURITY.md](SECURITY.md) says how.
+
 An issue that names the bundle kind (epics or milestones), the
 `stage_source`, and what the closing report said is usually enough to
 locate a problem. Please do not paste real ticket titles or URLs — a
