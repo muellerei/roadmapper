@@ -1,6 +1,6 @@
 {
   "name": "roadmapper",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Derive a Notion roadmap from GitLab epics and milestones. One way: GitLab stays the source of truth, Notion is the view.",
   "license": "MIT",
   "type": "module",
