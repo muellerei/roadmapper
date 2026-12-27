@@ -172,5 +172,5 @@ otherwise have cost data.
 
 The vocabulary itself — bundle, item, source, key, progress, state, stage,
 stage source, verdict, activity, health, children, number, owned column —
-is defined in `CONTEXT.md`. Terms in the diagrams above use it
+is defined in `GLOSSARY.md`. Terms in the diagrams above use it
 exactly; a synonym in code is a defect even when it reads better.

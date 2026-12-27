@@ -1,6 +1,6 @@
 # A permanent document may only cite a permanent document
 
-The published documents — the README, `CONTEXT.md`, `docs/architecture.md`
+The published documents — the README, `GLOSSARY.md`, `docs/architecture.md`
 and every ADR — carry their reasoning themselves. They may cite each
 other. They may not cite working material.
 
@@ -24,7 +24,7 @@ outsourcing its own reasoning to a document that was never meant to last.
 Anyone reading that ADR in two years would have found a pointer instead
 of an argument.
 
-`CONTEXT.md` proved the citations were unnecessary all along: it states
+`GLOSSARY.md` proved the citations were unnecessary all along: it states
 GitLab's recursion limit — error message, verification date and all —
 without referring to the draft at all. The information was already in the
 permanent layer. The citation only looked harmless because nobody

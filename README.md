@@ -10,7 +10,7 @@ stays the source of truth, Notion is the view.
 > under [Not yet verified](#not-yet-verified). See [docs/adr/](docs/adr/)
 > for the decisions and why they were made,
 > [docs/architecture.md](docs/architecture.md) for the boundaries between
-> the three stages, [CONTEXT.md](CONTEXT.md) for the vocabulary, and
+> the three stages, [GLOSSARY.md](GLOSSARY.md) for the vocabulary, and
 > [CHANGELOG.md](CHANGELOG.md) for what changed and which defects caused it.
 
 - One command, no daemon, no queue. Suitable for cron.

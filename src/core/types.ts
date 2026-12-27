@@ -33,7 +33,7 @@ export type Stage = {
   label: string | null
 }
 
-/** One issue inside a bundle (CONTEXT.md "Item"). */
+/** One issue inside a bundle (GLOSSARY.md "Item"). */
 export type Item = {
   key: string           // stable across runs, see section 5
   /** The number GitLab counts per project. Used for display ("#12"),
@@ -54,7 +54,7 @@ export type Item = {
   health: Health | null
 }
 
-/** A named group of issues (CONTEXT.md "Bundle").
+/** A named group of issues (GLOSSARY.md "Bundle").
  *
  *  Why `items` hangs off the bundle instead of standing flat beside it:
  *  progress is the property the tool exists for, and it is a statement
@@ -126,7 +126,7 @@ export type Row = {
   key: string
   /** The number GitLab counts per project, for DISPLAY ("#12"). It travels
    *  as its own field because identity is the key's job and display is this
-   *  one's (CONTEXT.md "Number") — reading it back out of the key inverts
+   *  one's (GLOSSARY.md "Number") — reading it back out of the key inverts
    *  that, and under `keyIs = 'url'` there is no number in the key to read. */
   number: number
   name: string

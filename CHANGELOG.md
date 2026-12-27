@@ -182,7 +182,7 @@ workspace; see *Not yet verified* in the README for what that leaves open.
 - Self-throttling at ~3 requests/second with `Retry-After` and jittered
   backoff, never configurable (ADR-0005).
 - 24 architecture decision records, `docs/architecture.md` for the stage
-  boundaries, and `CONTEXT.md` for the vocabulary.
+  boundaries, and `GLOSSARY.md` for the vocabulary.
 - `scripts/check-boundaries.sh`, which makes the stage boundary of
   ADR-0003 and ADR-0008 runnable rather than merely written down.
 

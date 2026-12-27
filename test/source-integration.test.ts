@@ -269,7 +269,7 @@ test('once fetched, a bundle carries no trace of where it came from', async () =
   const milestoneBundle = fromMilestones.bundles[0]!
 
   // Same shape, no discriminator: the core functions below take either
-  // without being told which source produced it (CONTEXT.md).
+  // without being told which source produced it (GLOSSARY.md).
   assert.deepEqual(Object.keys(epicBundle).sort(), Object.keys(milestoneBundle).sort())
 
   for (const bundle of [epicBundle, milestoneBundle]) {
