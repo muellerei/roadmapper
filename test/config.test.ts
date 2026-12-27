@@ -15,7 +15,9 @@ test('AK47 without --config it reads roadmapper.toml in the working directory', 
 
   assert.equal(configPathOf(undefined, dir), join(dir, 'roadmapper.toml'))
   const raw = readConfig(configPathOf(undefined, dir))
-  assert.deepEqual(raw, { gitlab: { host: 'gitlab.example.invalid' } })
+  // The parser returns tables without a prototype, which a strict comparison
+  // tells apart from an object literal. The clone has the ordinary one.
+  assert.deepEqual(structuredClone(raw), { gitlab: { host: 'gitlab.example.invalid' } })
 })
 
 test('AK47 --config names the file that is read', () => {

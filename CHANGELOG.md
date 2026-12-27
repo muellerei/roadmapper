@@ -154,6 +154,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   exercised above its lower bound, and the boundary script hung in no
   hook, so nothing ran it.
 
+### Security
+
+- `smol-toml` is at 1.9.1. Versions up to 1.8.0 parse a document in
+  quadratic time (GHSA-r4xh-jqrq-34v2). The only TOML this tool reads is
+  the configuration of whoever runs it, so nobody else could supply the
+  input, but the minimum version in `package.json` now excludes the
+  affected releases.
+
+  Since 1.9.0 the parser returns tables without a prototype. Validation
+  does not depend on one. A test that compared the parsed file with an
+  object literal did, and now compares a clone.
+
 ## [0.1.0] - 2026-08-28
 
 The state the repository was published in. Never tagged and never
